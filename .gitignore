@@ -26,3 +26,6 @@
 config/secrets.yml.key
 
 *.swp
+
+# Credentials - master keys should NOT be committed
+config/credentials/*.key
